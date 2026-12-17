@@ -12,7 +12,9 @@ html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-fa
 body{min-height:100svh;overflow-x:hidden}
 .home{min-height:100svh;display:grid;place-items:center;padding:24px}
 .wordmark{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:clamp(0px,.6vw,7px);font-size:clamp(48px,11vw,112px);font-weight:1000;line-height:1;letter-spacing:.015em;text-align:center;text-transform:uppercase}
-.wordmark span{display:inline-block;text-shadow:0 3px 0 #0000000a}
+.wordmark span{display:inline-block;text-shadow:0 3px 0 #0000000a;animation:letter-bob 2.2s ease-in-out infinite;will-change:transform}
+@keyframes letter-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
+.wordmark span:nth-child(2){animation-delay:-.18s}.wordmark span:nth-child(3){animation-delay:-.36s}.wordmark span:nth-child(4){animation-delay:-.54s}.wordmark span:nth-child(5){animation-delay:-.72s}.wordmark span:nth-child(6){animation-delay:-.9s}.wordmark span:nth-child(7){animation-delay:-1.08s}.wordmark span:nth-child(8){animation-delay:-1.26s}.wordmark span:nth-child(9){animation-delay:-1.44s}.wordmark span:nth-child(10){animation-delay:-1.62s}.wordmark span:nth-child(11){animation-delay:-1.8s}
 .wordmark span:nth-child(1){color:#ef6461}.wordmark span:nth-child(2){color:#f2b84b}.wordmark span:nth-child(3){color:#65b987}.wordmark span:nth-child(4){color:#5596e8}.wordmark span:nth-child(5){color:#a47bd5}.wordmark span:nth-child(6){color:#ef8c55}.wordmark span:nth-child(7){color:#55b9b0}.wordmark span:nth-child(8){color:#e16f9a}.wordmark span:nth-child(9){color:#86ad4b}.wordmark span:nth-child(10){color:#e3a23d}.wordmark span:nth-child(11){color:#6e91db}
 .drawer-toggle{position:fixed;right:0;top:50%;transform:translateY(-50%);z-index:5;border:0;border-radius:16px 0 0 16px;background:#fff;color:var(--ink);box-shadow:0 3px 18px #17233b18;padding:18px 12px;min-height:112px;font:800 14px system-ui;cursor:pointer;writing-mode:vertical-rl;display:flex;align-items:center;gap:12px}
 .drawer-toggle .bars{font-size:20px;line-height:1}
@@ -27,7 +29,7 @@ body.menu-open .drawer{transform:translateX(0)}
 .game-link:active{transform:scale(.99)}
 .game-icon{width:38px;height:38px;border-radius:11px;background:#fff;display:grid;place-items:center;font-size:22px}
 @media(max-width:520px){.wordmark{font-size:clamp(43px,12vw,70px);gap:0}.drawer{padding:20px 16px}.drawer-toggle{min-height:100px;padding:15px 9px}}
-@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
 </style>
 </head>
 <body>
