@@ -47,15 +47,15 @@ main.wrong{animation:shake .34s ease}
 @media(max-width:520px){main{padding-top:24px}.target{margin:7vh 0 7vh}.workspace{gap:7px}.zone{min-height:180px;padding:10px 5px;border-radius:15px}.zone-head{font-size:11px}.zone-head b{display:block;font-size:14px;margin:0 0 3px}.pieces{gap:4px 0;padding:12px 0}.h{width:26px;height:26px}.z{width:12px;height:26px}.e{width:12px;height:12px}.tray{gap:9px;padding:12px 8px;border-radius:16px}.source{min-width:0;flex:1;gap:7px;padding:9px 5px;min-height:60px}.source .h{width:29px;height:29px}.source .z{height:29px;width:13px}.source .e{width:13px;height:13px}.source span:last-child{font-size:12px}}
 @media(max-width:360px){.workspace{gap:5px}.zone{padding-inline:3px}.pieces{gap:3px 0}.h{width:23px;height:23px}.z{width:11px;height:23px}.e{width:11px;height:11px}.tray{gap:6px}.source{gap:5px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
- .home-link{align-self:flex-start;margin:0 0 8px;width:62px;height:62px;display:grid;place-items:center;color:#315eea;text-decoration:none;border-radius:17px;background:#fff;border:1px solid var(--line);box-shadow:0 3px 12px #17233b10;transition:transform .12s,background .12s}
-.home-link svg{width:36px;height:36px;display:block}
+ .home-link{align-self:flex-start;margin:0 0 8px;min-width:116px;height:62px;padding:0 15px;display:inline-flex;align-items:center;justify-content:center;gap:9px;color:#2453d4;text-decoration:none;border-radius:17px;background:#fff;border:2px solid #315eea;box-shadow:0 3px 12px #17233b18;font-size:16px;font-weight:850;letter-spacing:.02em;transition:transform .12s,background .12s}
+.home-link svg{width:30px;height:30px;display:block;flex:none}
 .home-link:active{transform:scale(.94);background:#f0f4ff}
 .home-link:focus-visible{outline:3px solid #315eea;outline-offset:3px}
 </style>
 </head>
 <body>
 <main>
-  <a class="home-link" href="./" aria-label="Zum Mathespiele-Hub" title="Zurück zum Hub"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg></a>
+  <a class="home-link" href="./" aria-label="Zur Startseite" title="Zurück zur Startseite"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 10 9-7 9 7"/><path d="M5 9.5V21h14V9.5"/><path d="M9 21v-7h6v7"/></svg><span>HOME</span></a>
   <div class="target" id="target" aria-label="Zielzahl">347</div>
   <section class="workspace" aria-label="Arbeitsfläche">
     <div class="zone" data-drop="h"><div class="zone-head"><b>H</b>Hunderter</div><div class="pieces" id="pieces-h"></div></div>
