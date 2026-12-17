@@ -12,7 +12,7 @@ html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-fa
 body{min-height:100svh;overflow-x:hidden}
 .home{min-height:100svh;display:grid;place-items:center;padding:24px}
 .brand{display:flex;flex-direction:column;align-items:center;gap:20px}
-.tagline{margin:0;text-align:center;font-size:clamp(18px,3vw,27px);font-weight:750;letter-spacing:.015em;color:#626b7a}
+.tagline{margin:0;text-align:center;font-size:clamp(18px,3vw,27px);font-weight:850;letter-spacing:.015em}\n.tagline span{display:inline-block;animation:tagline-bob 2.4s ease-in-out infinite;will-change:transform}\n@keyframes tagline-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-5px)}}\n.tagline span:nth-child(6n+1){color:#e85d5d}.tagline span:nth-child(6n+2){color:#e9a52f}.tagline span:nth-child(6n+3){color:#4cae78}.tagline span:nth-child(6n+4){color:#438bd8}.tagline span:nth-child(6n+5){color:#9a70c8}.tagline span:nth-child(6n){color:#e17a43}\n.tagline .space{width:.32em}\n.tagline span:nth-child(2){animation-delay:-.12s}.tagline span:nth-child(3){animation-delay:-.24s}.tagline span:nth-child(4){animation-delay:-.36s}.tagline span:nth-child(5){animation-delay:-.48s}.tagline span:nth-child(6){animation-delay:-.6s}.tagline span:nth-child(7){animation-delay:-.72s}.tagline span:nth-child(8){animation-delay:-.84s}.tagline span:nth-child(9){animation-delay:-.96s}.tagline span:nth-child(10){animation-delay:-1.08s}.tagline span:nth-child(11){animation-delay:-1.2s}.tagline span:nth-child(12){animation-delay:-1.32s}.tagline span:nth-child(13){animation-delay:-1.44s}.tagline span:nth-child(14){animation-delay:-1.56s}.tagline span:nth-child(15){animation-delay:-1.68s}.tagline span:nth-child(16){animation-delay:-1.8s}.tagline span:nth-child(17){animation-delay:-1.92s}.tagline span:nth-child(18){animation-delay:-2.04s}.tagline span:nth-child(19){animation-delay:-2.16s}.tagline span:nth-child(20){animation-delay:-2.28s}
 .wordmark{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:clamp(0px,.6vw,7px);font-size:clamp(48px,11vw,112px);font-weight:1000;line-height:1;letter-spacing:.015em;text-align:center;text-transform:uppercase}
 .wordmark span{display:inline-block;text-shadow:0 3px 0 #0000000a;animation:letter-bob 2.2s ease-in-out infinite;will-change:transform}
 @keyframes letter-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
@@ -38,7 +38,7 @@ body.menu-open .drawer{transform:translateX(0)}
 <main class="home">
   <div class="brand">
   <h1 class="wordmark" aria-label="Mathespiele"><span>M</span><span>A</span><span>T</span><span>H</span><span>E</span><span>S</span><span>P</span><span>I</span><span>E</span><span>L</span><span>E</span></h1>
-  <p class="tagline">spielerisch Mathe lernen.</p>
+  <p class="tagline" aria-label="spielerisch Mathe lernen."><span>s</span><span>p</span><span>i</span><span>e</span><span>l</span><span>e</span><span>r</span><span>i</span><span>s</span><span>c</span><span>h</span><span class="space"> </span><span>M</span><span>a</span><span>t</span><span>h</span><span>e</span><span class="space"> </span><span>l</span><span>e</span><span>r</span><span>n</span><span>e</span><span>n</span><span>.</span></p>
   </div>
 </main>
 <button class="drawer-toggle" id="openMenu" aria-expanded="false" aria-controls="gameDrawer"><span class="bars">☰</span><span>SPIELE</span></button>
