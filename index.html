@@ -11,6 +11,8 @@
 html,body{margin:0;min-height:100%;background:var(--bg);color:var(--ink);font-family:"Arial Rounded MT Bold","Trebuchet MS","Comic Sans MS",system-ui,sans-serif}
 body{min-height:100svh;overflow-x:hidden}
 .home{min-height:100svh;display:grid;place-items:center;padding:24px}
+.brand{display:flex;flex-direction:column;align-items:center;gap:20px}
+.tagline{margin:0;text-align:center;font-size:clamp(18px,3vw,27px);font-weight:750;letter-spacing:.015em;color:#626b7a}
 .wordmark{display:flex;justify-content:center;align-items:center;flex-wrap:wrap;gap:clamp(0px,.6vw,7px);font-size:clamp(48px,11vw,112px);font-weight:1000;line-height:1;letter-spacing:.015em;text-align:center;text-transform:uppercase}
 .wordmark span{display:inline-block;text-shadow:0 3px 0 #0000000a;animation:letter-bob 2.2s ease-in-out infinite;will-change:transform}
 @keyframes letter-bob{0%,100%{transform:translateY(0)}50%{transform:translateY(-13px)}}
@@ -34,7 +36,10 @@ body.menu-open .drawer{transform:translateX(0)}
 </head>
 <body>
 <main class="home">
+  <div class="brand">
   <h1 class="wordmark" aria-label="Mathespiele"><span>M</span><span>A</span><span>T</span><span>H</span><span>E</span><span>S</span><span>P</span><span>I</span><span>E</span><span>L</span><span>E</span></h1>
+  <p class="tagline">spielerisch Mathe lernen.</p>
+  </div>
 </main>
 <button class="drawer-toggle" id="openMenu" aria-expanded="false" aria-controls="gameDrawer"><span class="bars">☰</span><span>SPIELE</span></button>
 <div class="scrim" id="scrim"></div>
